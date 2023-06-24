@@ -98,4 +98,4 @@ public class YourPlugin extends JavaPlugin {
 }
 ```
 
-That's it! Now you can use Spigot-Injection to automatically inject services and components, as well as create commands, schedulers, repositories, and more.
+That's it! Now you can use spigot-injection to automatically inject services and components, as well as create commands, schedulers, repositories, and more.
