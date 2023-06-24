@@ -2,6 +2,7 @@
 
 To use spigot-injection in your Spigot project, you need to add it as a dependency and initialize it in your plugin's `onEnable` method.
 
+***
 
 ### Installation
 
