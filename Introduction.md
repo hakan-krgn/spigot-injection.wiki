@@ -1,53 +1,21 @@
-## Introduction
+## Welcome
 
-Welcome to the wiki page of spigot-injection! This wiki serves as a comprehensive guide and documentation for using spigot-injection in your Spigot projects. spigot-injection is a dependency injection library for Spigot plugins using Guice. It provides convenient features for managing commands, configurations, repositories, listeners, schedulers, databases.
+Welcome to the wiki page of spigot-injection! This wiki serves as a comprehensive guide and documentation for using spigot-injection in your Spigot projects. 
 
-## Getting Started
+## What is this library?
 
-To use spigot-injection in your Spigot project, you need to add it as a dependency and initialize it in your plugin's `onEnable` method.
+spigot-injection is a dependency injection library for Spigot plugins using Guice. It provides convenient features for managing commands, configurations, repositories, listeners, schedulers, databases.
 
+## Contrubuting
 
-### Installation
+**1. Follow the coding style:** Maintain consistency with the existing codebase. Follow the established coding style, naming conventions, and indentation used in the project.
 
-```xml
-<repository>
-    <id>jitpack.io</id>
-    <url>https://jitpack.io</url>
-</repository>
+**2. Document your code:** Provide clear and concise comments (javadocs) within your code to improve its readability and understanding. Document any complex algorithms or important functionality.
 
-<dependency>
-    <groupId>com.github.hakan-krgn</groupId>
-    <artifactId>spigot-injection</artifactId>
-    <version>0.0.5</version>
-    <scope>compile</scope>
-</dependency>
-```
+**3. Consider backward compatibility:** When making changes, consider the impact on existing users and plugins that rely on spigot-injection. Strive to maintain backward compatibility whenever possible.
 
-```groovy
-repositories {
-    maven { url 'https://jitpack.io' }
-}
+Thank you for your interest in contributing to spigot-injection.
 
-dependencies {
-    implementation 'com.github.hakan-krgn:spigot-injection:0.0.5'
-}
-```
+## License
 
-****
-
-### Registration
-
-Initialize the library in your plugin's `onEnable` method.
-
-```java
-@Scanner("your.base.package")
-public class YourPlugin extends JavaPlugin {
-
-    @Override
-    public void onEnable() {
-        SpigotBootstrap.run(this);
-    }
-}
-```
-
-That's it! Now you can use Spigot-Injection to automatically inject services and components, as well as create commands, schedulers, repositories, and more.
+spigot-injection is licensed under the permissive MIT license. Please check out [LICENSE](https://github.com/hakan-krgn/spigot-injection/blob/master/LICENSE) for more info.
