@@ -6,10 +6,12 @@ To use spigot-injection in your Spigot project, you need to add it as a dependen
 ### Installation
 
 ```xml
-<repository>
-    <id>jitpack.io</id>
-    <url>https://jitpack.io</url>
-</repository>
+<repositories>
+    <repository>
+        <id>jitpack.io</id>
+        <url>https://jitpack.io</url>
+    </repository>
+</repositories>
 
 <dependencies>
     <dependency>
